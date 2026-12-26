@@ -1,12 +1,4 @@
 
-P_Data = []
-G_Data = []
-
-first_time = True
-Ended = False
-
-Player_Up = ''
-Game_Up = ''
 
 
 def mainmenu():
